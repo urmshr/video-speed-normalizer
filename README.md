@@ -15,7 +15,7 @@ When playing a video that meets any of the following conditions, the playback sp
 Videos are targeted if the title contains a set keyword. You can also include channel names in the judgment (default: disabled).
 
 By default, the following keywords are set:
-`MV`, `music`, `choreography` etc.
+`MV`, `music`, `choreography`, `踊ってみた`, `コント`, `漫才` etc.
 
 ### Official Artist Badge (default: enabled)
 
