@@ -1,8 +1,8 @@
-# Video Speed Normalizer
+# Video Speed Normalizer for YouTube™
 
 English | [日本語](README.ja.md)
 
-A Chrome extension that automatically resets the playback speed to 1.0x when playing YouTube videos that meet specific conditions.
+A browser extension that automatically resets the playback speed to 1.0x when playing YouTube videos that meet specific conditions.
 
 This is useful if you always want to play music videos or videos of certain genres at 1.0x speed.
 
@@ -43,6 +43,6 @@ This software is licensed under the [MIT license](LICENSE).
 
 ## Disclaimer
 
-- "YouTube" is a trademark or registered trademark of Google LLC.
+- "YouTube" is a trademark of Google LLC. This extension is not affiliated with or endorsed by Google.
 - This extension is not affiliated with YouTube / Google LLC in any way.
 - Use at your own risk. The developer is not responsible for any damages incurred through the use of this extension.

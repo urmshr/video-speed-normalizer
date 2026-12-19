@@ -1,8 +1,8 @@
-# Video Speed Normalizer
+# Video Speed Normalizer for YouTube™
 
 [English](README.md) | 日本語
 
-YouTube で条件に当てはまる動画を再生したときに、再生速度を自動で 1.0 倍に戻す Chrome 拡張機能
+YouTube で条件に当てはまる動画を再生したときに、再生速度を自動で 1.0 倍に戻すブラウザー拡張機能です。
 
 ミュージックビデオや特定のジャンルの動画を常に 1.0 倍で再生したい場合に便利です。
 
@@ -43,6 +43,6 @@ YouTube で条件に当てはまる動画を再生したときに、再生速度
 
 ## 注意事項
 
-- 「YouTube」は Google LLC の商標または登録商標です。
+- 「YouTube」は Google LLC の商標です。本拡張機能は Google と提携しておらず、Google による承認・推奨を受けたものでもありません。
 - 本拡張機能は YouTube / Google LLC とは一切関係ありません。
 - 利用は自己責任で行ってください。本拡張機能の利用により生じたいかなる損害についても開発者は責任を負いません。

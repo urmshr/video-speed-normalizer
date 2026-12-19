@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Video Speed Normalizer"
+    "message": "Video Speed Normalizer for YouTube™"
   },
   "extDescription": {
-    "message": "YouTube で条件に当てはまる動画を再生したときに、再生速度を自動で 1.0 倍に戻す拡張機能"
+    "message": "YouTube™ で条件に当てはまる動画を再生したときに、再生速度を自動で 1.0 倍に戻す拡張機能"
   },
   "keywordsListLabel": {
     "message": "キーワードリスト"
