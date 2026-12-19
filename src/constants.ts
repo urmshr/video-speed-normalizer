@@ -2,28 +2,32 @@ export const INITIAL_DEFAULT_KEYWORDS_EN = [
   "music",
   "MV",
   "M/V",
-  "lyric video",
+  "lyric",
   "official video",
   "performance video",
   "audio",
   "visualizer",
   "feat.",
+  "ft.",
   "live",
   "dance",
   "cover",
-  "tour",
   "ASMR",
   "choreography",
   "remix",
   "acoustic",
   "single",
+  "song",
+  "concert",
+  "karaoke",
+  "instrumental",
+  "soundtrack",
 ];
 
 export const INITIAL_DEFAULT_KEYWORDS_JA = [
   "音楽",
   "歌",
   "曲",
-  "ツアー",
   "ラップ",
   "ソング",
   "ライブ",
@@ -33,7 +37,6 @@ export const INITIAL_DEFAULT_KEYWORDS_JA = [
   "カバー",
   "コント",
   "漫才",
-  "ネタ",
 ];
 
 export const INITIAL_EXCLUDE_KEYWORDS: string[] = [];
@@ -57,20 +60,9 @@ export const DEFAULT_SETTINGS = {
   enableDescriptionMusicMatch: true,
 } as const;
 
-function getUiLanguage(): string {
-  try {
-    return chrome?.i18n?.getUILanguage?.() ?? "en";
-  } catch {
-    return "en";
-  }
-}
-
+// popup が配列に直接 push するため毎回新しい配列を返す
 export function getInitialDefaultKeywords(): string[] {
-  const language = getUiLanguage().toLowerCase();
-  if (language.startsWith("ja")) {
-    return [...INITIAL_DEFAULT_KEYWORDS_EN, ...INITIAL_DEFAULT_KEYWORDS_JA];
-  }
-  return [...INITIAL_DEFAULT_KEYWORDS_EN];
+  return [...INITIAL_DEFAULT_KEYWORDS_EN, ...INITIAL_DEFAULT_KEYWORDS_JA];
 }
 
 export const SELECTORS = {

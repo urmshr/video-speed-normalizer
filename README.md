@@ -4,7 +4,7 @@ English | [日本語](README.ja.md)
 
 A browser extension that automatically resets the playback speed to 1.0x when playing YouTube videos that meet specific conditions.
 
-This is useful if you always want to play music videos or videos of certain genres at 1.0x speed.
+For example, music videos or videos of specific genres can be set to always play at 1.0x speed.
 
 ## Judgment Conditions
 
@@ -15,7 +15,7 @@ When playing a video that meets any of the following conditions, the playback sp
 Videos are targeted if the title contains a set keyword. You can also include channel names in the judgment (default: disabled).
 
 By default, the following keywords are set:
-`MV`, `music`, `choreography` etc.
+`MV`, `music`, `choreography`, `踊ってみた`, `コント`, `漫才` etc.
 
 ### Official Artist Badge (default: enabled)
 
