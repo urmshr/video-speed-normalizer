@@ -47,12 +47,6 @@
   "searchInChannelHelp": {
     "message": "動画のタイトルだけでなくチャンネル名にもキーワード・除外キーワードが含まれるかを確認します。"
   },
-  "enableTitlePatternLabel": {
-    "message": "タイトルが特定の形式なら等倍で再生する"
-  },
-  "enableTitlePatternHelp": {
-    "message": "動画のタイトルが \"アーティスト名「曲名」\" や \"アーティスト - 曲名\" のような形式の場合にも等倍で再生します。"
-  },
   "removeKeywordAria": {
     "message": "キーワードを削除"
   },

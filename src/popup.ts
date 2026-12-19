@@ -52,9 +52,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const searchInChannelCheckbox = document.getElementById(
     "searchInChannel"
   ) as HTMLInputElement;
-  const enableTitlePatternCheckbox = document.getElementById(
-    "enableTitlePatternMatch"
-  ) as HTMLInputElement;
   const enableOfficialArtistCheckbox = document.getElementById(
     "enableOfficialArtistMatch"
   ) as HTMLInputElement;
@@ -203,14 +200,12 @@ document.addEventListener("DOMContentLoaded", () => {
       currentKeywords = data.keywords;
       currentExcludeKeywords = data.excludeKeywords;
       searchInChannelCheckbox.checked = data.searchInChannel;
-      enableTitlePatternCheckbox.checked = data.enableTitlePatternMatch;
       enableOfficialArtistCheckbox.checked = data.enableOfficialArtistMatch;
       enableDescriptionMusicCheckbox.checked = data.enableDescriptionMusicMatch;
     } catch {
       currentKeywords = getInitialDefaultKeywords();
       currentExcludeKeywords = [...INITIAL_EXCLUDE_KEYWORDS];
       searchInChannelCheckbox.checked = DEFAULT_SETTINGS.searchInChannel;
-      enableTitlePatternCheckbox.checked = DEFAULT_SETTINGS.enableTitlePatternMatch;
       enableOfficialArtistCheckbox.checked = DEFAULT_SETTINGS.enableOfficialArtistMatch;
       enableDescriptionMusicCheckbox.checked = DEFAULT_SETTINGS.enableDescriptionMusicMatch;
     }
@@ -259,17 +254,6 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     } catch (e) {
       searchInChannelCheckbox.checked = !searchInChannelCheckbox.checked;
-    }
-  });
-
-  enableTitlePatternCheckbox.addEventListener("change", async () => {
-    try {
-      await chrome.storage.sync.set({
-        enableTitlePatternMatch: enableTitlePatternCheckbox.checked,
-      });
-    } catch (e) {
-      enableTitlePatternCheckbox.checked =
-        !enableTitlePatternCheckbox.checked;
     }
   });
 

@@ -13,16 +13,6 @@ export function buildKeywordPattern(keywords: string[]): RegExp {
     : new RegExp(`(?:${escaped.join("|")})`, "i");
 }
 
-export function isArtistTitleFormat(title: string): boolean {
-  const t = title.trim();
-  return (
-    /[^「」『』]+[「『][^「」『』]+[」』]/.test(t) ||
-    /.+?\s[-−‐‒–—－ーｰ]\s.+/.test(t) ||
-    /.+?\s[\\/／]\s.+/.test(t) ||
-    /.+?\s["'“”][^"'“”]+["'“”]/.test(t)
-  );
-}
-
 export function hasOfficialArtistBadge(): boolean {
   const badges = document.querySelectorAll<HTMLElement>(
     SELECTORS.OFFICIAL_ARTIST_BADGE,
@@ -64,7 +54,6 @@ export function evaluateMatch(
     keywords,
     excludeKeywords,
     searchInChannel,
-    enableTitlePatternMatch,
     enableOfficialArtistMatch,
     enableDescriptionMusicMatch,
   } = data;
@@ -90,11 +79,6 @@ export function evaluateMatch(
     return { matched: true, reason: "description music section" };
   }
 
-  if (enableTitlePatternMatch && title && isArtistTitleFormat(title)) {
-    log("match: artist/title format");
-    return { matched: true, reason: "artist/title format" };
-  }
-
   if (keywords.length > 0) {
     const kwPattern = buildKeywordPattern(keywords);
 
@@ -115,7 +99,7 @@ export function evaluateMatch(
 
 // タイトルによる先行判定
 export function evaluateEarlyMatch(title: string, data: StorageData): boolean {
-  const { keywords, excludeKeywords, enableTitlePatternMatch } = data;
+  const { keywords, excludeKeywords } = data;
 
   if (
     excludeKeywords.length > 0 &&
@@ -124,9 +108,5 @@ export function evaluateEarlyMatch(title: string, data: StorageData): boolean {
     return false;
   }
 
-  if (keywords.length > 0 && buildKeywordPattern(keywords).test(title)) {
-    return true;
-  }
-
-  return enableTitlePatternMatch && isArtistTitleFormat(title);
+  return keywords.length > 0 && buildKeywordPattern(keywords).test(title);
 }

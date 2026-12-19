@@ -25,15 +25,6 @@ Videos are targeted if an official artist badge (♪) is displayed next to the c
 
 Videos are targeted if there is a "Music" section in the video description.
 
-### Title Format (default: disabled)
-
-Videos are targeted if their title matches one of the following formats:
-
-- `aaa "bbb"`, `aaa 'bbb'`
-- `aaa「bbb」`, `aaa『bbb』`
-- `aaa - bbb` (Supports multiple hyphen and dash symbols, including full-width and half-width)
-- `aaa / bbb` (Supports full-width and half-width slashes)
-
 ## Exclude Keywords
 
 If a title or channel name contains an exclude keyword, the playback speed will not be changed even if other conditions are met. This is empty by default.

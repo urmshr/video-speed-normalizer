@@ -47,12 +47,6 @@
   "searchInChannelHelp": {
     "message": "Also match keywords and excluded keywords in the channel name."
   },
-  "enableTitlePatternLabel": {
-    "message": "Normalize title patterns"
-  },
-  "enableTitlePatternHelp": {
-    "message": "Play at normal speed when the title matches patterns like Artist - Song or Artist 'Song', and similar formats."
-  },
   "removeKeywordAria": {
     "message": "Remove keyword"
   },
