@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Video Speed Normalizer"
+    "message": "Video Speed Normalizer for YouTube™"
   },
   "extDescription": {
-    "message": "Automatically resets YouTube playback speed to 1.0x when a video matches your conditions."
+    "message": "Automatically resets YouTube™ playback speed to 1.0x when a video matches your conditions."
   },
   "keywordsListLabel": {
     "message": "Keywords"
@@ -46,12 +46,6 @@
   },
   "searchInChannelHelp": {
     "message": "Also match keywords and excluded keywords in the channel name."
-  },
-  "enableTitlePatternLabel": {
-    "message": "Normalize title patterns"
-  },
-  "enableTitlePatternHelp": {
-    "message": "Play at normal speed when the title matches patterns like Artist - Song or Artist 'Song', and similar formats."
   },
   "removeKeywordAria": {
     "message": "Remove keyword"

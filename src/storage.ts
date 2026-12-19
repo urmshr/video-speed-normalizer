@@ -40,10 +40,6 @@ function parseBooleanSettings(raw: Record<string, unknown>): AppSettings {
       raw.searchInChannel,
       DEFAULT_SETTINGS.searchInChannel,
     ),
-    enableTitlePatternMatch: asBoolean(
-      raw.enableTitlePatternMatch,
-      DEFAULT_SETTINGS.enableTitlePatternMatch,
-    ),
     enableOfficialArtistMatch: asBoolean(
       raw.enableOfficialArtistMatch,
       DEFAULT_SETTINGS.enableOfficialArtistMatch,
@@ -97,12 +93,6 @@ export function applyStorageChanges(
     updated.searchInChannel = asBoolean(
       changes.searchInChannel.newValue,
       DEFAULT_SETTINGS.searchInChannel,
-    );
-  }
-  if (changes.enableTitlePatternMatch) {
-    updated.enableTitlePatternMatch = asBoolean(
-      changes.enableTitlePatternMatch.newValue,
-      DEFAULT_SETTINGS.enableTitlePatternMatch,
     );
   }
   if (changes.enableOfficialArtistMatch) {

@@ -53,7 +53,6 @@ export const CONFIG = {
 
 export const DEFAULT_SETTINGS = {
   searchInChannel: false,
-  enableTitlePatternMatch: false,
   enableOfficialArtistMatch: true,
   enableDescriptionMusicMatch: true,
 } as const;
